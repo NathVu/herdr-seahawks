@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" shape-rendering="crispEdges">
+  <rect width="320" height="200" fill="#001224"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="90" height="200" fill="#001933"/>
+  <rect x="90" y="0" width="1" height="200" fill="#a5acaf33"/>
+  <!-- Brand -->
+  <rect x="8" y="8" width="14" height="10" fill="#002244" stroke="#69be28" stroke-width="1"/>
+  <rect x="26" y="11" width="44" height="4" fill="#f0f4f8"/>
+  <!-- Spaces -->
+  <rect x="8" y="28" width="74" height="8" rx="2" fill="#072d54"/>
+  <rect x="8" y="40" width="74" height="8" rx="2" fill="#69be2833"/>
+  <!-- Lumen Field -->
+  <rect x="6" y="56" width="78" height="12" fill="#002244"/>
+  <rect x="6" y="68" width="78" height="100" fill="#134728"/>
+  <rect x="6" y="88" width="78" height="16" fill="#185932"/>
+  <rect x="6" y="120" width="78" height="16" fill="#185932"/>
+  <rect x="6" y="103" width="78" height="1" fill="#ffffff66"/>
+  <rect x="6" y="119" width="78" height="1" fill="#ffffffaa"/>
+  <rect x="6" y="135" width="78" height="1" fill="#ffffff66"/>
+  <rect x="6" y="168" width="78" height="12" fill="#002244"/>
+  <rect x="6" y="68" width="78" height="2" fill="#69be28"/>
+  <rect x="6" y="166" width="78" height="2" fill="#69be28"/>
+  <!-- Players & Ball -->
+  <rect x="20" y="96" width="10" height="10" rx="2" fill="#002244" stroke="#69be28" stroke-width="1"/>
+  <rect x="54" y="124" width="10" height="10" rx="2" fill="#69be28"/>
+  <rect x="38" y="110" width="8" height="5" rx="2" fill="#9c5526"/>
+  <!-- Tabs -->
+  <rect x="91" y="0" width="229" height="18" fill="#001933"/>
+  <rect x="98" y="4" width="52" height="10" rx="2" fill="#0d3a68"/>
+  <rect x="98" y="13" width="52" height="2" fill="#69be28"/>
+  <rect x="154" y="4" width="46" height="10" rx="2" fill="#072d54"/>
+  <!-- Terminal Card -->
+  <rect x="98" y="24" width="214" height="156" rx="4" fill="#002244" stroke="#69be28" stroke-width="1.5"/>
+  <rect x="98" y="24" width="214" height="14" rx="4" fill="#001933"/>
+  <rect x="104" y="28" width="22" height="6" rx="2" fill="#69be28"/>
+  <rect x="130" y="29" width="60" height="4" fill="#f0f4f8"/>
+  <rect x="106" y="48" width="84" height="3" fill="#69be28"/>
+  <rect x="106" y="56" width="130" height="3" fill="#a5acaf"/>
+  <rect x="106" y="64" width="96" height="3" fill="#f0f4f8"/>
+  <!-- Status bar -->
+  <rect x="91" y="184" width="229" height="16" fill="#001933"/>
+  <rect x="98" y="188" width="40" height="7" rx="1" fill="#69be28"/>
+  <rect x="144" y="189" width="55" height="4" fill="#a5acaf"/>
+</svg>

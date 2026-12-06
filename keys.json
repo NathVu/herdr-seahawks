@@ -1,0 +1,17 @@
+{
+  "global": {
+    "cmd-shift-a": {
+      "command": "tab.new",
+      "args": {
+        "argv": [
+          "agy"
+        ]
+      }
+    }
+  },
+  "layout:seahawks": {
+    "cmd-shift-m": "seahawks-status.toggle_playbook",
+    "cmd-shift-g": "seahawks-status.toggle_changes",
+    "cmd-shift-e": "seahawks-status.toggle_files"
+  }
+}

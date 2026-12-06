@@ -1,0 +1,14 @@
+{
+  "place": "none",
+  "focusable": true,
+  "link_handlers": [
+    {
+      "kind": "file",
+      "pattern": "(?i)\\.(md|markdown|mdx)(?:[:#?].*)?$"
+    },
+    {
+      "kind": "url",
+      "pattern": "(?i)^file://.*\\.(md|markdown|mdx)(?:[#?:].*)?$"
+    }
+  ]
+}
